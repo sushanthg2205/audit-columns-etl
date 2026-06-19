@@ -1,0 +1,6 @@
+customer_id,customer_name,email,country,sales
+101,John,john@gmail.com,USA,1200
+102,Smith,,UK,800
+103,Rahul,rahul@gmail.com,India,
+104,,emma@gmail.com,Canada,500
+105,David,david@gmail.com,,900
